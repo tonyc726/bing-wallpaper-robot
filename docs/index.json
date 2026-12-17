@@ -1,10 +1,10 @@
 {
   "version": "2.0",
   "schemaVersion": 2,
-  "dataVersion": "md5:f6959fdf26b5ae2e1c6fa7fbdbef3383",
-  "generatedAt": "2026-12-16T23:44:53.360Z",
-  "lastModified": "2026-12-16T23:44:53.360Z",
-  "totalWallpapers": 2094,
+  "dataVersion": "md5:ba7d3f9712d48391d576d9898a95fd30",
+  "generatedAt": "2026-12-17T21:46:05.353Z",
+  "lastModified": "2026-12-17T21:46:05.353Z",
+  "totalWallpapers": 2095,
   "chunks": {
     "2020-12": {
       "version": "md5:d5691d9ef07e146bc9529c594f4d7845",
@@ -535,18 +535,18 @@
       "previousHash": "5480089818eec295b4dc0c6aa3a84c79"
     },
     "2026-12": {
-      "version": "md5:ee7c26a3a348a7473848fc35c31d1433",
-      "updatedAt": null,
-      "isChanged": false,
-      "recordCount": 16,
-      "checksum": "md5:7706dd8b17d8cc9d54bd02ec09466c13",
+      "version": "md5:67ca5a81b96da6d5e48879d532e01f5e",
+      "updatedAt": "2026-12-17T21:46:05.347Z",
+      "isChanged": true,
+      "recordCount": 17,
+      "checksum": "md5:f22b0190c249d07961b357a6aa51e3f7",
       "previousHash": "ee7c26a3a348a7473848fc35c31d1433"
     }
   },
   "stats": {
-    "total": 2094,
-    "changedChunks": 0,
-    "unchangedChunks": 67,
+    "total": 2095,
+    "changedChunks": 1,
+    "unchangedChunks": 66,
     "colors": [
       {
         "name": "010101",
@@ -592,7 +592,7 @@
     "byMonth": [
       {
         "month": "2026-12",
-        "count": 16
+        "count": 17
       },
       {
         "month": "2026-11",
@@ -931,6 +931,6 @@
   ],
   "latestMonth": "2026-12",
   "oldestMonth": "2020-12",
-  "allJsVersion": "md5:56ec2625b2443039933b9fab91a5bfdf",
+  "allJsVersion": "md5:4aae2cf67dcbc1bd70a2be192338a60a",
   "updateLog": []
 }
