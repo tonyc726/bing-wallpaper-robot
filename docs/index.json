@@ -1,10 +1,10 @@
 {
   "version": "2.0",
   "schemaVersion": 2,
-  "dataVersion": "md5:1366e1f22289bb33febaceb6c8349880",
-  "generatedAt": "2026-12-31T23:18:35.792Z",
-  "lastModified": "2026-12-31T23:18:35.792Z",
-  "totalWallpapers": 2109,
+  "dataVersion": "md5:9d4853bd70b887927024379e352f9766",
+  "generatedAt": "2027-01-01T23:24:59.338Z",
+  "lastModified": "2027-01-01T23:24:59.338Z",
+  "totalWallpapers": 2110,
   "chunks": {
     "2020-12": {
       "version": "md5:d5691d9ef07e146bc9529c594f4d7845",
@@ -536,17 +536,25 @@
     },
     "2026-12": {
       "version": "md5:bbc25e86ab25f648e4174b58dfb67ed5",
-      "updatedAt": "2026-12-31T23:18:35.782Z",
-      "isChanged": true,
+      "updatedAt": null,
+      "isChanged": false,
       "recordCount": 31,
       "checksum": "md5:52f811988746ff7963a809c4167de47f",
-      "previousHash": "1be3715ccc616a5f4e0f7f29f5ae207c"
+      "previousHash": "bbc25e86ab25f648e4174b58dfb67ed5"
+    },
+    "2027-01": {
+      "version": "md5:cfd62a87a2dce9d50b9835ea7d861081",
+      "updatedAt": "2027-01-01T23:24:59.329Z",
+      "isChanged": true,
+      "recordCount": 1,
+      "checksum": "md5:fc00d54501afb750ac02794f26e3b6bd",
+      "previousHash": null
     }
   },
   "stats": {
-    "total": 2109,
+    "total": 2110,
     "changedChunks": 1,
-    "unchangedChunks": 66,
+    "unchangedChunks": 67,
     "colors": [
       {
         "name": "010101",
@@ -590,6 +598,10 @@
       }
     ],
     "byMonth": [
+      {
+        "month": "2027-01",
+        "count": 1
+      },
       {
         "month": "2026-12",
         "count": 31
@@ -861,6 +873,7 @@
     ]
   },
   "monthList": [
+    "2027-01",
     "2026-12",
     "2026-11",
     "2026-10",
@@ -929,8 +942,8 @@
     "2021-01",
     "2020-12"
   ],
-  "latestMonth": "2026-12",
+  "latestMonth": "2027-01",
   "oldestMonth": "2020-12",
-  "allJsVersion": "md5:f35d769fedb1cee9fec37e19d24475f1",
+  "allJsVersion": "md5:6a51141bc31140ed15399abafc804c6b",
   "updateLog": []
 }

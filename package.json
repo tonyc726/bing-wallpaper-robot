@@ -1,6 +1,6 @@
 {
   "name": "bing-wallpaper-robot",
-  "version": "1.9.30",
+  "version": "2.0.0",
   "description": "Daily updated, compacted metadata chunks of Bing Wallpapers",
   "private": false,
   "publishConfig": {
